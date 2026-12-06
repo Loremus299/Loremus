@@ -114,7 +114,7 @@ export function Window({
         <div
           onPointerDown={onResizeDown}
           onPointerMove={onResizeMove}
-          className="fixed right-0 h-2 w-2 cursor-se-resize"
+          className="fixed right-0 -bottom-7 h-3 w-3 cursor-se-resize"
         />
       </div>
     </div>
