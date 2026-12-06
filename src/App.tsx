@@ -1,9 +1,12 @@
-import { Button } from "./components/ui/button"
+import { createBrowserRouter, RouterProvider } from "react-router"
+import Root from "./routes/page"
+
+const router = createBrowserRouter([{ path: "/", Component: Root }])
 
 export default function App() {
   return (
-    <div>
-      <Button>Hi</Button>
-    </div>
+    <main>
+      <RouterProvider router={router} />
+    </main>
   )
 }
