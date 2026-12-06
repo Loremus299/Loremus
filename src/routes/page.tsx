@@ -8,7 +8,7 @@ export default function Page() {
         defaultHeight={250}
         defaultWidth={450}
         defaultX={50}
-        defaultY={54}
+        defaultY={50}
         onClose={() => window.alert("window closed")}
         onMinimize={() => window.alert("window minimized")}
         onFullScreen={() => window.alert("window fullscreen")}
