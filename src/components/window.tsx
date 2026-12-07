@@ -5,7 +5,12 @@ import { ChevronDown, Square, X } from "lucide-react"
 
 export function WindowManager(props: ComponentProps<"main">) {
   return (
-    <main className={cn(props.className, "absolute")}>{props.children}</main>
+    <main
+      className={cn(props.className, "pointer-events-none absolute")}
+      id={props.id}
+    >
+      {props.children}
+    </main>
   )
 }
 
@@ -75,7 +80,7 @@ export function Window({
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         className={cn(
-          "flex h-7 cursor-grab items-center justify-between gap-1 bg-accent-foreground pr-1 pl-1 active:cursor-grabbing"
+          "pointer-events-auto flex h-7 cursor-grab items-center justify-between gap-1 bg-accent-foreground pr-1 pl-1 active:cursor-grabbing"
         )}
       >
         {iconURL && <img className="h-4" src={iconURL} />}
