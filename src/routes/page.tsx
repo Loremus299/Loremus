@@ -1,52 +1,57 @@
-import App from "@/components/app"
 import { Window, WindowManager } from "@/components/window"
+import wallpaper from "@/assets/bitmap.png"
 
 export default function Page() {
   return (
     <div>
-      <WindowManager className="h-screen w-screen" id="window-manager" />
-      <div className="grid gap-4 p-4">
-        <App
-          icon="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fpngimg.com%2Fuploads%2Fwikipedia%2Fwikipedia_PNG7.png&f=1&nofb=1&ipt=966792afd02b98e06dcdea2648c59378a6e19ce5a2aa7db6f5d10cefabca48f0&ipo=images"
-          node={
-            <Window
-              border={true}
-              defaultHeight={250}
-              defaultWidth={450}
-              defaultX={50}
-              defaultY={50}
-              onClose={() => window.alert("window closed")}
-              onMinimize={() => window.alert("window minimized")}
-              onFullScreen={() => window.alert("window fullscreen")}
-            >
-              <div className="h-full w-full bg-amber-600"></div>
-            </Window>
-          }
-          parentId="window-manager"
+      <img
+        className="pointer-events-none fixed top-0 -z-50 h-screen w-screen object-cover"
+        src={wallpaper}
+        about="wallpaper"
+      />
+      <WindowManager className="h-screen w-screen" id="window-manager">
+        <Window
+          border={true}
+          defaultHeight={150}
+          defaultWidth={300}
+          defaultX={100}
+          defaultY={100}
         >
-          Wikipedia
-        </App>
-        <App
-          icon="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fpngimg.com%2Fuploads%2Fwikipedia%2Fwikipedia_PNG7.png&f=1&nofb=1&ipt=966792afd02b98e06dcdea2648c59378a6e19ce5a2aa7db6f5d10cefabca48f0&ipo=images"
-          node={
-            <Window
-              border={true}
-              defaultHeight={250}
-              defaultWidth={450}
-              defaultX={50}
-              defaultY={50}
-              onClose={() => window.alert("window closed")}
-              onMinimize={() => window.alert("window minimized")}
-              onFullScreen={() => window.alert("window fullscreen")}
-            >
-              <div className="h-full w-full bg-amber-600"></div>
-            </Window>
-          }
-          parentId="window-manager"
+          <div className="h-full w-full overflow-scroll bg-red-100 p-2">
+            <h1 className="text-xl font-semibold tracking-tight underline">
+              Loremus
+            </h1>
+            <h2 className="text-sm text-muted-foreground">
+              My little place on the internet.
+            </h2>
+            <h4 className="mt-2">
+              I do game dev, web dev, art as my hobbies and publish them online
+              for everyone to see :3 I hope you like them :3
+            </h4>
+          </div>
+        </Window>
+
+        <Window
+          border={true}
+          defaultHeight={150}
+          defaultWidth={300}
+          defaultX={500}
+          defaultY={500}
         >
-          Wikipedia
-        </App>
-      </div>
+          <div className="h-full w-full overflow-scroll bg-red-100 p-2">
+            <h1 className="text-xl font-semibold tracking-tight underline">
+              Loremus
+            </h1>
+            <h2 className="text-sm text-muted-foreground">
+              My little place on the internet.
+            </h2>
+            <h4 className="mt-2">
+              I do game dev, web dev, art as my hobbies and publish them online
+              for everyone to see :3 I hope you like them :3
+            </h4>
+          </div>
+        </Window>
+      </WindowManager>
     </div>
   )
 }
