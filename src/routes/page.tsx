@@ -21,11 +21,8 @@ export default function Page() {
           icon={monsterIcon}
           iconURL={monsterIcon}
         >
-          <div className="pointer-events-auto h-full w-full overflow-scroll bg-red-200">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus
-            molestias non deserunt, perferendis soluta officia omnis odio quam
-            rerum, natus, id consequuntur consequatur eveniet molestiae fugit
-            impedit repellendus sint. Blanditiis.
+          <div className="pointer-events-auto h-full w-full overflow-scroll bg-red-200 p-2">
+            <h3 className="text-xl tracking-tight">Monster</h3>
           </div>
         </AppSystem>
       </WindowManager>

@@ -6,8 +6,8 @@
       "name": "vite-app",
       "dependencies": {
         "@base-ui/react": "^1.9.0",
-        "@fontsource-variable/pixelify-sans": "^5.3.1",
-        "@fontsource-variable/public-sans": "^5.3.0",
+        "@fontsource-variable/handjet": "^5.3.2",
+        "@fontsource/silkscreen": "^5.3.1",
         "@tailwindcss/vite": "^4",
         "class-variance-authority": "^0.7.1",
         "cn": "^0.5.2",
@@ -132,9 +132,9 @@
 
     "@floating-ui/utils": ["@floating-ui/utils@0.2.12", "", {}, "sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww=="],
 
-    "@fontsource-variable/pixelify-sans": ["@fontsource-variable/pixelify-sans@5.3.1", "", {}, "sha512-sg5jnOgspD2IsMOf0U/NTCEcBPK9SYywJNqmiZj03mn1UNdsm5m4vZZ8Mhd4RbpQYXFIB4Z/ELSs4Rdk1aju6A=="],
+    "@fontsource-variable/handjet": ["@fontsource-variable/handjet@5.3.2", "", {}, "sha512-C6N3mzVbK0ZrD5ZFj31PTuJ2DnWGS+TLwmVbmmflVGV1YLQ9mnBB+SO0Y5eSL01fm5YkqZbgvk2Bg2tOJ43QqA=="],
 
-    "@fontsource-variable/public-sans": ["@fontsource-variable/public-sans@5.3.0", "", {}, "sha512-AVfkmAt50BMXWpOO21FAntiJFKGX6xTc2dSL8dxtDteONe9IuRXJWGbs0EbG955vAMCq23ENeuopuW87cGWDSQ=="],
+    "@fontsource/silkscreen": ["@fontsource/silkscreen@5.3.1", "", {}, "sha512-NsQhXTDd00V2kmK4QdQs5SQBg6zM2aUM67yp5V2fBAiE95yYO5yR7WMJj7rC/N5tyCesZdzJBzWvcQcgvxFGXw=="],
 
     "@humanfs/core": ["@humanfs/core@0.19.2", "", { "dependencies": { "@humanfs/types": "^0.15.0" } }, "sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA=="],
 
