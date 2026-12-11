@@ -19,6 +19,7 @@ export default function Page() {
           defaultY={100}
           name="Monster"
           icon={monsterIcon}
+          iconURL={monsterIcon}
         >
           <div className="pointer-events-auto h-full w-full overflow-scroll bg-red-200">
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus
