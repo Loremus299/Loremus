@@ -5,8 +5,11 @@ const router = createBrowserRouter([{ path: "/", Component: Root }])
 
 export default function App() {
   return (
-    <main>
-      <RouterProvider router={router} />
-    </main>
+    <>
+      <title>Loremus</title>
+      <main>
+        <RouterProvider router={router} />
+      </main>
+    </>
   )
 }

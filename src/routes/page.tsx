@@ -1,57 +1,33 @@
-import { Window, WindowManager } from "@/components/window"
-import wallpaper from "@/assets/bitmap.png"
+import { WindowManager } from "@/components/window"
+import AppSystem from "@/components/app-system"
+import bitmap from "@/assets/bitmap.png"
+import monsterIcon from "@/assets/monster.png"
 
 export default function Page() {
   return (
-    <div>
+    <>
       <img
-        className="pointer-events-none fixed top-0 -z-50 h-screen w-screen object-cover"
-        src={wallpaper}
-        about="wallpaper"
+        src={bitmap}
+        alt="wallpaper"
+        className="pointer-events-none fixed top-0 h-screen w-screen object-cover"
       />
-      <WindowManager className="h-screen w-screen" id="window-manager">
-        <Window
-          border={true}
-          defaultHeight={150}
-          defaultWidth={300}
+      <WindowManager className="h-screen w-screen p-4" id="window-manager">
+        <AppSystem
+          defaultHeight={300}
+          defaultWidth={500}
           defaultX={100}
           defaultY={100}
+          name="Monster"
+          icon={monsterIcon}
         >
-          <div className="h-full w-full overflow-scroll bg-red-100 p-2">
-            <h1 className="text-xl font-semibold tracking-tight underline">
-              Loremus
-            </h1>
-            <h2 className="text-sm text-muted-foreground">
-              My little place on the internet.
-            </h2>
-            <h4 className="mt-2">
-              I do game dev, web dev, art as my hobbies and publish them online
-              for everyone to see :3 I hope you like them :3
-            </h4>
+          <div className="pointer-events-auto h-full w-full overflow-scroll bg-red-200">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus
+            molestias non deserunt, perferendis soluta officia omnis odio quam
+            rerum, natus, id consequuntur consequatur eveniet molestiae fugit
+            impedit repellendus sint. Blanditiis.
           </div>
-        </Window>
-
-        <Window
-          border={true}
-          defaultHeight={150}
-          defaultWidth={300}
-          defaultX={500}
-          defaultY={500}
-        >
-          <div className="h-full w-full overflow-scroll bg-red-100 p-2">
-            <h1 className="text-xl font-semibold tracking-tight underline">
-              Loremus
-            </h1>
-            <h2 className="text-sm text-muted-foreground">
-              My little place on the internet.
-            </h2>
-            <h4 className="mt-2">
-              I do game dev, web dev, art as my hobbies and publish them online
-              for everyone to see :3 I hope you like them :3
-            </h4>
-          </div>
-        </Window>
+        </AppSystem>
       </WindowManager>
-    </div>
+    </>
   )
 }
