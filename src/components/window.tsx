@@ -1,7 +1,6 @@
 import { cn } from "cn"
 import { useRef, useState, type ComponentProps, type PointerEvent } from "react"
 import { Button } from "./ui/button"
-import { ChevronDown, Square, X } from "lucide-react"
 
 export function WindowManager(props: ComponentProps<"main">) {
   return (
@@ -91,7 +90,7 @@ export function Window({
             className={"hover:text-emerald-500"}
             onClick={onFullScreen}
           >
-            <Square size={4} />
+            ⃞
           </Button>
           <Button
             size={"icon-xs"}
@@ -99,7 +98,7 @@ export function Window({
             className={"hover:text-amber-500"}
             onClick={onMinimize}
           >
-            <ChevronDown size={4} />
+            _
           </Button>
           <Button
             size={"icon-xs"}
@@ -107,7 +106,7 @@ export function Window({
             className={"hover:text-red-500"}
             onClick={onClose}
           >
-            <X size={4} />
+            X
           </Button>
         </div>
       </div>
