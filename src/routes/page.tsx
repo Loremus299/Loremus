@@ -23,6 +23,8 @@ export default function Page() {
         >
           <div className="pointer-events-auto h-full w-full overflow-scroll bg-red-200 p-2">
             <h3 className="text-xl tracking-tight">Monster</h3>
+            <p className="text-sm">All monster flavors I've had + ranked.</p>
+            <div></div>
           </div>
         </AppSystem>
       </WindowManager>
