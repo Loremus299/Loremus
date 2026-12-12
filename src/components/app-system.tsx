@@ -33,6 +33,7 @@ export default function AppSystem({ name, icon, ...props }: Props) {
           {...props}
           onClose={() => setWindowOpen(false)}
           onFullScreen={() => navigate(`/${name.toLowerCase()}`)}
+          onMinimize={() => {}}
           border={true}
         >
           {props.children}
