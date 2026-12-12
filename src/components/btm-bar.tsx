@@ -5,7 +5,7 @@ export default function BottomBar() {
   const appCtx = useContext(AppCtx)
 
   return (
-    <div className="fixed bottom-0 h-10 w-screen border-t-2 border-accent-foreground bg-red-500">
+    <div className="fixed bottom-0 flex h-10 w-screen border-t-2 border-accent-foreground bg-red-500">
       {appCtx.openApps.map((item) => (
         <button
           key={item.icon}

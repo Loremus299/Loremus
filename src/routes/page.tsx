@@ -11,7 +11,9 @@ import {
   type SetStateAction,
 } from "react"
 import MonsterWindow from "./monsterWindow"
+import userIcon from "@/assets/user.png"
 import BottomBar from "@/components/btm-bar"
+import UserWindow from "./userWindow"
 
 type OpenApp = {
   name: string
@@ -43,13 +45,29 @@ export default function Page() {
         className="pointer-events-none fixed top-0 h-screen w-screen object-cover"
       />
       <BottomBar />
-      <WindowManager className="h-screen w-screen p-4" id="window-manager">
+      <WindowManager
+        className="h-screen w-screen overflow-hidden p-4"
+        id="window-manager"
+      >
+        <AppSystem
+          defaultHeight={size.h}
+          defaultWidth={size.w}
+          defaultX={size.x}
+          defaultY={size.y}
+          name="User"
+          appPosition=""
+          icon={userIcon}
+          iconURL={userIcon}
+        >
+          <UserWindow />
+        </AppSystem>
         <AppSystem
           defaultHeight={size.h}
           defaultWidth={size.w}
           defaultX={size.x}
           defaultY={size.y}
           name="Monster"
+          appPosition="top-24"
           icon={monsterIcon}
           iconURL={monsterIcon}
         >

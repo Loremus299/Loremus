@@ -11,9 +11,18 @@ import { useNavigate } from "react-router"
 import { cn } from "cn"
 import { AppCtx } from "@/routes/page"
 
-type Props = ComponentProps<typeof Window> & { name: string; icon: string }
+type Props = ComponentProps<typeof Window> & {
+  name: string
+  icon: string
+  appPosition: string
+}
 
-export default function AppSystem({ name, icon, ...props }: Props) {
+export default function AppSystem({
+  name,
+  icon,
+  appPosition,
+  ...props
+}: Props) {
   const [windowOpen, setWindowOpen] = useState(false)
   const [isPortrait, setIsPortrait] = useState(false)
   const [isHidden, setIsHidden] = useState(false)
@@ -28,7 +37,10 @@ export default function AppSystem({ name, icon, ...props }: Props) {
   return (
     <>
       <Button
-        className="pointer-events-auto grid size-18 place-items-center"
+        className={cn(
+          "pointer-events-auto absolute grid size-18 place-items-center",
+          appPosition
+        )}
         variant={"ghost"}
         onClick={() => {
           if (isPortrait) {
