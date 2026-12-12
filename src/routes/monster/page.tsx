@@ -53,7 +53,7 @@ export default function Page() {
                   <p className="text-xl font-semibold tracking-tighter landscape:mt-7">
                     {monsterData[currentDrink].name}
                   </p>
-                  <p>{monsterData[currentDrink].review}</p>
+                  <p className="text-sm">{monsterData[currentDrink].review}</p>
                 </div>
               </div>
             </div>
