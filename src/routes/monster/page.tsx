@@ -61,8 +61,8 @@ export default function Page() {
               <h3>Total</h3>
               <div className="grid grid-cols-2">
                 <div>
-                  <p>Personal Rating</p>
-                  <p>Gay Service Tax</p>
+                  <p>Rating</p>
+                  <p>Gay Tax</p>
                   <p className="mt-2 border-t-2 border-accent-foreground">
                     To Pay (You owe me!)
                   </p>

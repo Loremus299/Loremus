@@ -3,11 +3,29 @@ import { WindowManager } from "@/components/window"
 import AppSystem from "@/components/app-system"
 import bitmap from "@/assets/bitmap.png"
 import monsterIcon from "@/assets/monster.png"
-import { useLayoutEffect, useState } from "react"
+import {
+  createContext,
+  useLayoutEffect,
+  useState,
+  type Dispatch,
+  type SetStateAction,
+} from "react"
 import MonsterWindow from "./monsterWindow"
+import BottomBar from "@/components/btm-bar"
+
+type OpenApp = {
+  name: string
+  icon: string
+  setIsHidden: Dispatch<SetStateAction<boolean>>
+}
+export const AppCtx = createContext<{
+  openApps: OpenApp[]
+  setOpenApps: Dispatch<SetStateAction<OpenApp[]>>
+}>({ openApps: [], setOpenApps: () => {} })
 
 export default function Page() {
   const [size, setSize] = useState({ h: 0, w: 0, x: 0, y: 0 })
+  const [openApps, setOpenApps] = useState<OpenApp[]>([])
   useLayoutEffect(() => {
     const h = window.innerHeight * 0.5
     const w = Math.min(window.innerWidth * 0.75, h * (16 / 9))
@@ -18,12 +36,13 @@ export default function Page() {
   }, [setSize])
 
   return (
-    <>
+    <AppCtx.Provider value={{ openApps, setOpenApps }}>
       <img
         src={bitmap}
         alt="wallpaper"
         className="pointer-events-none fixed top-0 h-screen w-screen object-cover"
       />
+      <BottomBar />
       <WindowManager className="h-screen w-screen p-4" id="window-manager">
         <AppSystem
           defaultHeight={size.h}
@@ -37,6 +56,6 @@ export default function Page() {
           <MonsterWindow />
         </AppSystem>
       </WindowManager>
-    </>
+    </AppCtx.Provider>
   )
 }
