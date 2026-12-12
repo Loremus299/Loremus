@@ -9,17 +9,17 @@ export default function Page() {
   return (
     <div className="h-screen w-screen overflow-y-scroll bg-pink-100">
       <div className="flex border-b-2 border-accent-foreground bg-accent p-4">
-        <img src={monsterIcon} className="size-26" />
+        <img src={monsterIcon} className="size-20" />
         <div>
-          <h1 className="text-6xl font-bold tracking-tighter">Monster</h1>
+          <h1 className="text-4xl font-bold tracking-tighter">Monster</h1>
           <p>People who purchased also purchased Blahaj :3</p>
         </div>
       </div>
-      <main className="grid grid-cols-2">
+      <main className="grid grid-cols-2 portrait:grid-cols-1">
         <div className="p-4">
           <h2 className="text-xl tracking-tight">Vending Machine</h2>
           <p className="text-xs">Pick your drink.</p>
-          <div className="mt-4 flex flex-wrap border-accent-foreground bg-pink-300 p-4">
+          <div className="mt-4 flex flex-wrap border-accent-foreground bg-pink-300 p-4 portrait:grid portrait:grid-cols-3">
             {monsterData.map((item, index) => (
               <button
                 key={index}
@@ -44,13 +44,13 @@ export default function Page() {
             </div>
             <div className="border-b-2 border-accent-foreground p-2">
               <h2 className="tracking-tighter">Products.</h2>
-              <div className="mt-2 flex">
+              <div className="mt-2 flex portrait:grid">
                 <img
                   src={monsterData[currentDrink].image}
                   className="w-1/6 p-4"
                 />
                 <div>
-                  <p className="mt-7 text-xl font-semibold tracking-tighter">
+                  <p className="text-xl font-semibold tracking-tighter landscape:mt-7">
                     {monsterData[currentDrink].name}
                   </p>
                   <p>{monsterData[currentDrink].review}</p>
@@ -62,7 +62,7 @@ export default function Page() {
               <div className="grid grid-cols-2">
                 <div>
                   <p>Personal Rating</p>
-                  <p>GST (Gay Service Tax)</p>
+                  <p>Gay Service Tax</p>
                   <p className="mt-2 border-t-2 border-accent-foreground">
                     To Pay (You owe me!)
                   </p>
