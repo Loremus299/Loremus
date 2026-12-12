@@ -27,7 +27,7 @@ export default function MonsterWindow() {
         <img src={monsterIcon} className="size-24" />
         <div>
           <h3 className="text-5xl font-bold tracking-tight">Monster</h3>
-          <p className="text-sm">All monster flavors I've had + ranked :3</p>
+          <p className="text-sm">All monster flavors I've had + ranked ♥︎</p>
         </div>
       </div>
       <div className="flex flex-wrap justify-between gap-2 p-2">
