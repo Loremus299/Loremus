@@ -12,22 +12,20 @@ export default function Page() {
         <img src={monsterIcon} className="size-26" />
         <div>
           <h1 className="text-6xl font-bold tracking-tighter">Monster</h1>
-          <p>The gay juice :3</p>
+          <p>People who purchased also purchased Blahaj :3</p>
         </div>
       </div>
       <main className="grid grid-cols-2">
         <div className="p-4">
           <h2 className="text-xl tracking-tight">Vending Machine</h2>
           <p className="text-xs">Pick your drink.</p>
-          <div className="mt-4 flex flex-wrap justify-between gap-4 border-2 border-accent-foreground bg-pink-300 p-4">
+          <div className="mt-4 flex flex-wrap border-accent-foreground bg-pink-300 p-4">
             {monsterData.map((item, index) => (
               <button
                 key={index}
                 className={cn(
                   "grid size-30 place-items-center",
-                  currentDrink === index
-                    ? "bg-pink-400/50"
-                    : "border-2 border-accent-foreground"
+                  currentDrink === index ? "bg-pink-400/50" : "bg-pink-100/25"
                 )}
                 onClick={() => setCurrentDrink(index)}
               >
@@ -71,11 +69,11 @@ export default function Page() {
                 </div>
                 <div>
                   <p>
-                    {currentDrink} / {monsterData.length}
+                    {monsterData.length - currentDrink} / {monsterData.length}
                   </p>
                   <p>+ $ 12</p>
                   <p className="mt-2 border-t-2 border-accent-foreground">
-                    = {(currentDrink + 1) * 12 + 50} Boykisses
+                    = {(monsterData.length - currentDrink) * 12 + 50} Boykisses
                   </p>
                 </div>
               </div>

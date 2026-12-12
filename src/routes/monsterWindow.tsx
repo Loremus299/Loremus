@@ -30,7 +30,7 @@ export default function MonsterWindow() {
           <p className="text-sm">All monster flavors I've had + ranked ♥︎</p>
         </div>
       </div>
-      <div className="flex flex-wrap justify-between gap-2 p-2">
+      <div className="flex flex-wrap gap-2 p-2">
         {monsterData.map((item, index) => (
           <div
             key={index}
