@@ -67,7 +67,7 @@ export default function Page() {
           defaultX={size.x}
           defaultY={size.y}
           name="Monster"
-          appPosition="top-24"
+          appPosition="top-26"
           icon={monsterIcon}
           iconURL={monsterIcon}
         >
