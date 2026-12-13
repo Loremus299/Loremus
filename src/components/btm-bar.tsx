@@ -1,6 +1,7 @@
 import { AppCtx } from "@/routes/page"
 import { useContext, useEffect, useState } from "react"
 import wifiIcon from "@/assets/wifi.png"
+import btIcon from "@/assets/bt.png"
 
 export default function BottomBar() {
   const appCtx = useContext(AppCtx)
@@ -28,6 +29,7 @@ export default function BottomBar() {
         </button>
       ))}
       <div className="mr-3 ml-auto flex h-10 place-items-center gap-3">
+        <img src={btIcon} className="h-4" />
         <img src={wifiIcon} className="h-6" />
         {`${time.toDateString()} - ${time.getHours()}:${time.getMinutes()}:${time.getSeconds()}`}
       </div>
