@@ -10,6 +10,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: contains(github.server_url, 'git.gay')
     runs-on: docker
     container: oven/bun:alpine
     env:
