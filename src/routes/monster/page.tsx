@@ -29,7 +29,7 @@ export default function Page() {
           <h1 className="text-4xl font-bold tracking-tighter">Monster</h1>
           <p>People who purchased also purchased Blahaj :3</p>
         </div>
-        <div className="ml-auto">
+        <div className="ml-auto portrait:hidden">
           <Button className="bg-pink-400" onClick={() => navigate("/")}>
             <ArrowLeft /> Desktop
           </Button>
