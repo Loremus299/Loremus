@@ -70,7 +70,7 @@ export default function AppSystem({
           onFullScreen={() => navigate(`/${name.toLowerCase()}`)}
           border={true}
           className={cn(
-            "drop-shadow-md/100 drop-shadow-purple-900",
+            "shadow-[8px_37px_0_0_#3b0764]",
             isHidden ? "hidden" : ""
           )}
         >
