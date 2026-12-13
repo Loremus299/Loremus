@@ -68,7 +68,7 @@ export function Window({
 
   return (
     <div
-      className={cn(props.className, "relative")}
+      className={cn("absolute", props.className)}
       style={{
         width: size.w,
         height: size.h,
