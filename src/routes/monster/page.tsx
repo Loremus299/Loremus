@@ -40,7 +40,7 @@ export default function Page() {
           <div className="rounded-2xl bg-neutral-950 p-4 text-center text-accent">
             <h2 className="text-xl tracking-tight">Vending Machine</h2>
             <p className="text-xs">Pick your drink.</p>
-            <div className="mt-4 grid gap-2 rounded-xl border-accent-foreground bg-pink-400 p-4 portrait:grid-cols-2 landscape:grid-cols-3">
+            <div className="mt-4 grid gap-2 rounded-xl border-accent-foreground bg-pink-400 p-4 portrait:grid-cols-2 landscape:grid-cols-2">
               {monsterData.map((item, index) => (
                 <button
                   key={index}
@@ -75,7 +75,7 @@ export default function Page() {
           </div>
         </div>
         <div className="col-span-3 p-4">
-          <div className="receipt-wrap">
+          <div className="receipt-wrap sticky top-4">
             <div className="receipt border-2 border-b-0 border-accent-foreground bg-accent">
               <div className="border-b-2 border-dashed border-accent-foreground p-2 text-center">
                 <h1 className="text-ce text-xl tracking-tighter">
