@@ -10,7 +10,7 @@ concurrency:
 
 jobs:
   deploy:
-    runs-on: codeberg-tiny
+    runs-on: docker
     container: oven/bun:alpine
     env:
       VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
