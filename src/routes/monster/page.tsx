@@ -1,14 +1,25 @@
+/* eslint-disable react-hooks/set-state-in-effect */
 import monsterData from "@/data/monster.json"
 import monsterIcon from "@/assets/monster.png"
-import { useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { cn } from "cn"
 import { Button } from "@/components/ui/button"
 import { ArrowLeft } from "lucide-react"
 import { useNavigate } from "react-router"
+import kaching from "@/assets/purchase.wav"
+import wooosh from "@/assets/drink.wav"
 
 export default function Page() {
   const [currentDrink, setCurrentDrink] = useState(0)
   const navigate = useNavigate()
+  const [orderedDrink, setOrderedDrink] = useState(false)
+  const audioRef = useRef<HTMLAudioElement>(null)
+
+  useEffect(() => {
+    setOrderedDrink(false)
+    audioRef.current!.pause()
+    audioRef.current!.currentTime = 0
+  }, [currentDrink])
 
   return (
     <div className="h-screen w-screen overflow-y-scroll bg-pink-100">
@@ -24,12 +35,12 @@ export default function Page() {
           </Button>
         </div>
       </div>
-      <main className="grid grid-cols-2 portrait:grid-cols-1">
-        <div className="p-4">
+      <main className="grid grid-cols-10 portrait:grid-cols-1">
+        <div className="col-span-7 p-4">
           <div className="rounded-2xl bg-neutral-950 p-4 text-center text-accent">
             <h2 className="text-xl tracking-tight">Vending Machine</h2>
             <p className="text-xs">Pick your drink.</p>
-            <div className="mt-4 grid gap-2 rounded-xl border-accent-foreground bg-pink-400 p-4 portrait:grid-cols-2 landscape:grid-cols-4">
+            <div className="mt-4 grid gap-2 rounded-xl border-accent-foreground bg-pink-400 p-4 portrait:grid-cols-2 landscape:grid-cols-3">
               {monsterData.map((item, index) => (
                 <button
                   key={index}
@@ -46,16 +57,26 @@ export default function Page() {
               ))}
             </div>
             <div className="mt-4 flex w-full gap-4 portrait:grid">
-              <Button className="portrait:w-full">Order now</Button>
+              <Button
+                className="portrait:w-full"
+                onClick={async () => {
+                  setOrderedDrink(true)
+                  const audio = document.createElement("audio")
+                  audio.src = kaching
+                  await audio.play()
+                }}
+              >
+                Order now
+              </Button>
               <div className="grid h-6.5 w-full place-items-center rounded-xl bg-neutral-900 text-xs text-muted-foreground outline-1 outline-pink-100 portrait:hidden">
                 click on receipt's drink after ordering :3
               </div>
             </div>
           </div>
         </div>
-        <div className="p-4">
+        <div className="col-span-3 p-4">
           <div className="receipt-wrap">
-            <div className="receipt mt-4 border-2 border-b-0 border-accent-foreground bg-accent">
+            <div className="receipt border-2 border-b-0 border-accent-foreground bg-accent">
               <div className="border-b-2 border-dashed border-accent-foreground p-2 text-center">
                 <h1 className="text-ce text-xl tracking-tighter">
                   Loremus Co.
@@ -64,13 +85,26 @@ export default function Page() {
               </div>
               <div className="border-b-2 border-dashed border-accent-foreground p-2">
                 <h2 className="tracking-tighter">Products.</h2>
-                <div className="mt-2 flex portrait:grid">
+                <div className="mt-2 grid">
                   <img
+                    key={currentDrink}
                     src={monsterData[currentDrink].image}
-                    className="w-1/6 p-4"
+                    className="w-1/5 pt-4 pl-8 duration-600"
+                    onClick={async (t) => {
+                      if (orderedDrink) {
+                        t.currentTarget.style.rotate = "45deg"
+                        audioRef.current!.play()
+                      }
+                    }}
+                  />
+                  <audio
+                    className="hidden"
+                    src={wooosh}
+                    loop={true}
+                    ref={audioRef}
                   />
                   <div>
-                    <p className="text-xl font-semibold tracking-tighter landscape:mt-7">
+                    <p className="mt-7 text-xl font-semibold tracking-tighter">
                       {monsterData[currentDrink].name}
                     </p>
                     <p className="text-sm">
@@ -86,7 +120,7 @@ export default function Page() {
                     <p>Rating</p>
                     <p>Gay Tax</p>
                     <p className="mt-2 border-t-2 border-accent-foreground">
-                      To Pay (You owe me!)
+                      To Pay
                     </p>
                   </div>
                   <div>
