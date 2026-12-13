@@ -35,7 +35,9 @@ export default function Page() {
                   key={index}
                   className={cn(
                     "grid place-items-center bg-pink-100/25 p-4",
-                    currentDrink === index ? "outline-2 outline-pink-200" : ""
+                    currentDrink === index
+                      ? "bg-pink-100/50 outline-2 outline-pink-200"
+                      : "bg-pink-100/25"
                   )}
                   onClick={() => setCurrentDrink(index)}
                 >
