@@ -87,18 +87,18 @@ export function Window({
           <Button
             size={"icon-xs"}
             variant={"default"}
-            className={"hover:text-emerald-500"}
-            onClick={onFullScreen}
+            className={"mr-1 hover:text-amber-500"}
+            onClick={onMinimize}
           >
-            ⃞
+            _
           </Button>
           <Button
             size={"icon-xs"}
             variant={"default"}
-            className={"hover:text-amber-500"}
-            onClick={onMinimize}
+            className={"hover:text-emerald-500"}
+            onClick={onFullScreen}
           >
-            _
+            ⃞
           </Button>
           <Button
             size={"icon-xs"}
