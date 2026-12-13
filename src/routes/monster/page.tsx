@@ -22,7 +22,7 @@ export default function Page() {
   }, [currentDrink])
 
   return (
-    <div className="h-screen w-screen overflow-y-scroll bg-pink-100">
+    <div className="monster-bg h-screen w-screen overflow-y-scroll bg-pink-100">
       <div className="flex border-b-2 border-accent-foreground bg-accent p-4">
         <img src={monsterIcon} className="size-20" />
         <div>
@@ -36,7 +36,7 @@ export default function Page() {
         </div>
       </div>
       <main className="grid grid-cols-10 portrait:grid-cols-1">
-        <div className="col-span-7 p-4">
+        <div className="col-span-6 p-4">
           <div className="rounded-2xl bg-neutral-950 p-4 text-center text-accent">
             <h2 className="text-xl tracking-tight">Vending Machine</h2>
             <p className="text-xs">Pick your drink.</p>
@@ -74,7 +74,7 @@ export default function Page() {
             </div>
           </div>
         </div>
-        <div className="col-span-3 p-4">
+        <div className="col-span-4 p-4">
           <div className="receipt-wrap sticky top-4">
             <div className="receipt border-2 border-b-0 border-accent-foreground bg-accent">
               <div className="border-b-2 border-dashed border-accent-foreground p-2 text-center">

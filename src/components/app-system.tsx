@@ -69,7 +69,10 @@ export default function AppSystem({
           onMinimize={() => setIsHidden(true)}
           onFullScreen={() => navigate(`/${name.toLowerCase()}`)}
           border={true}
-          className={cn(isHidden ? "hidden" : "")}
+          className={cn(
+            "drop-shadow-md/100 drop-shadow-purple-900",
+            isHidden ? "hidden" : ""
+          )}
         >
           {props.children}
         </Window>

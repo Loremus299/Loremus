@@ -104,3 +104,10 @@
     50% / calc(var(--tooth) * 2) 100%;
   
 }
+
+.monster-bg {
+  background-image: repeating-conic-gradient(#f472b6 0% 25%, #fce7f3 0% 50%);
+  background-position: 0 0, 16px 16px;
+  background-size: 32px 32px;
+  background-color: #fce7f3;
+}

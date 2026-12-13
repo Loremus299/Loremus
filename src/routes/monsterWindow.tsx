@@ -9,7 +9,7 @@ import {
 export default function MonsterWindow() {
   return (
     <div className="pointer-events-auto h-full w-full overflow-scroll bg-accent">
-      <div className="mb-4 flex gap-4 border-b-2 border-accent-foreground bg-red-200 pl-2 text-sm">
+      <div className="mb-4 flex gap-4 border-b-2 border-accent-foreground bg-purple-200 pl-2 text-sm">
         <Tooltip>
           <TooltipTrigger>File</TooltipTrigger>
           <TooltipContent>Sorted by rating.</TooltipContent>
@@ -37,7 +37,7 @@ export default function MonsterWindow() {
             className="grid max-w-40 place-items-center gap-2 border-2 border-accent-foreground text-wrap"
           >
             <img src={item.image} className="max-h-30 p-2" />
-            <p className="border-t-2 border-accent-foreground bg-red-300 p-2 text-xs">
+            <p className="border-t-2 border-accent-foreground bg-purple-300 p-2 text-xs">
               {item.name}
             </p>
           </div>
