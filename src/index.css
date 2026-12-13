@@ -92,3 +92,15 @@
     @apply font-sans;
     }
 }
+
+.receipt-wrap {
+  filter: drop-shadow(0 3px 0 #000);
+}
+
+.receipt {
+  --tooth: 12px;
+  padding-bottom: 24px;
+  mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 90deg, #0000 90deg)
+    50% / calc(var(--tooth) * 2) 100%;
+  
+}
