@@ -111,8 +111,7 @@
 }
 
 .user-bg {
-  background-image: repeating-conic-gradient(#85accc 0% 25%, #dceaf5 0% 50%);
-  background-position: 0 0, 32px 32px;
-  background-size: 64px 64px;
+  background: repeating-linear-gradient(transparent, transparent 4px, #85accc 4px, #85accc 6px, transparent 6px, transparent 8px, #85accc 6px, #85accc 16px, transparent 16px, transparent 18px, #85accc 18px, #85accc 20px, transparent 20px, transparent 32px), repeating-linear-gradient(90deg, transparent, transparent 4px, #85accc 4px, #85accc 6px, transparent 6px, transparent 8px, #85accc 6px, #85accc 16px, transparent 16px, transparent 18px, #85accc 18px, #85accc 20px, transparent 20px, transparent 32px), #dceaf5;
+  background-blend-mode: multiply;
   background-color: #dceaf5;
 }
