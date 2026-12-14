@@ -3,6 +3,7 @@ import codebergIcon from "@/assets/socials/codeberg.png"
 import gayIcon from "@/assets/socials/gay.png"
 import itchIcon from "@/assets/socials/itch.png"
 import bskyIcon from "@/assets/socials/bsky.png"
+import aiIcon from "@/assets/ai.png"
 import {
   Tooltip,
   TooltipContent,
@@ -70,6 +71,32 @@ export default function UserWindow() {
               <TooltipContent>Bluesky</TooltipContent>
             </Tooltip>
           </div>
+        </div>
+        <div className="grid place-items-center">
+          <div className="flex place-items-center gap-4">
+            <img src={aiIcon} className="size-12" />
+            <p>Say no to AI.</p>
+          </div>
+        </div>
+      </div>
+      <div className="grid gap-4 border-b-2 border-accent-foreground p-4 leading-5 tracking-tight">
+        <h3 className="text-lg font-bold tracking-tighter">Credits</h3>
+        <div>
+          <p>1. Pixel Art - Pixelorama</p>
+          <p>2. Wallpaper - Inkscape</p>
+          <p>3. Tech stack - React, Vite, Shadcn, Tailwind, Typescript</p>
+        </div>
+        <div className="grid gap-2">
+          <p className="font-bold">Music</p>
+          <p>
+            Cash Register Purchase by Zott820 -- https://freesound.org/s/209578/
+            -- License: Creative Commons 0 Cash Register Fake.wav by CapsLok --
+            https://freesound.org/s/184438/ -- License: Creative Commons 0
+          </p>
+          <p>
+            Pouring a fizzy drink.wav by craigglenday --
+            https://freesound.org/s/517176/ -- License: Creative Commons 0
+          </p>
         </div>
       </div>
     </div>
