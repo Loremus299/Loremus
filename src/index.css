@@ -111,3 +111,10 @@
   background-size: 32px 32px;
   background-color: #fce7f3;
 }
+
+.user-bg {
+  background-image: repeating-conic-gradient(#85accc 0% 25%, #dceaf5 0% 50%);
+  background-position: 0 0, 32px 32px;
+  background-size: 64px 64px;
+  background-color: #dceaf5;
+}

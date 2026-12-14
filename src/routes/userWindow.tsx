@@ -13,7 +13,21 @@ import {
 export default function UserWindow() {
   return (
     <div className="pointer-events-auto h-full w-full overflow-scroll bg-accent">
-      <div className="flex gap-2 border-b-2 border-accent-foreground p-4">
+      <div className="mb-4 flex gap-4 border-b-2 border-accent-foreground bg-purple-200 pl-2 text-sm">
+        <Tooltip>
+          <TooltipTrigger>File</TooltipTrigger>
+          <TooltipContent>I love you :3</TooltipContent>
+        </Tooltip>
+        <Tooltip>
+          <TooltipTrigger>Navigation</TooltipTrigger>
+          <TooltipContent>Title, description, socials, credits.</TooltipContent>
+        </Tooltip>
+        <Tooltip>
+          <TooltipTrigger>Help</TooltipTrigger>
+          <TooltipContent>Fullscreen for reviews.</TooltipContent>
+        </Tooltip>
+      </div>
+      <div className="flex gap-2 border-b-2 border-accent-foreground p-4 pt-0">
         <img src="/favicon.png" className="size-8" />
         <div>
           <h1 className="text-xl tracking-tight">Loremus</h1>
@@ -79,24 +93,31 @@ export default function UserWindow() {
           </div>
         </div>
       </div>
-      <div className="grid gap-4 border-b-2 border-accent-foreground p-4 leading-5 tracking-tight">
+      <div className="border-b-2 border-accent-foreground p-4 leading-5 tracking-tight">
         <h3 className="text-lg font-bold tracking-tighter">Credits</h3>
-        <div>
-          <p>1. Pixel Art - Pixelorama</p>
-          <p>2. Wallpaper - Inkscape</p>
-          <p>3. Tech stack - React, Vite, Shadcn, Tailwind, Typescript</p>
-        </div>
-        <div className="grid gap-2">
-          <p className="font-bold">Music</p>
-          <p>
-            Cash Register Purchase by Zott820 -- https://freesound.org/s/209578/
-            -- License: Creative Commons 0 Cash Register Fake.wav by CapsLok --
-            https://freesound.org/s/184438/ -- License: Creative Commons 0
-          </p>
-          <p>
-            Pouring a fizzy drink.wav by craigglenday --
-            https://freesound.org/s/517176/ -- License: Creative Commons 0
-          </p>
+        <div className="grid gap-4">
+          <div>
+            <p>1. Pixel Art - Pixelorama</p>
+            <p>2. Wallpaper - Inkscape</p>
+            <p>3. Tech stack - React, Vite, Shadcn, Tailwind, Typescript</p>
+          </div>
+          <div className="grid gap-2">
+            <p className="font-bold">Music</p>
+            <p>
+              Cash Register Purchase by Zott820 --
+              https://freesound.org/s/209578/ -- License: Creative Commons 0
+              Cash Register Fake.wav by CapsLok --
+              https://freesound.org/s/184438/ -- License: Creative Commons 0
+            </p>
+            <p>
+              Pouring a fizzy drink.wav by craigglenday --
+              https://freesound.org/s/517176/ -- License: Creative Commons 0
+            </p>
+            <p>
+              writing - pen - wide 01.wav by Anthousai --
+              https://freesound.org/s/337087/ -- License: Creative Commons 0
+            </p>
+          </div>
         </div>
       </div>
     </div>
