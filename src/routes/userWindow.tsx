@@ -1,10 +1,8 @@
-import pic from "../../public/favicon.png"
-
 export default function UserWindow() {
   return (
     <div className="pointer-events-auto h-full w-full overflow-scroll bg-accent">
       <div className="flex gap-2 border-b-2 border-accent-foreground p-4">
-        <img src={pic} className="size-8" />
+        <img src="/favicon.png" className="size-8" />
         <div>
           <h1 className="text-xl tracking-tight">Loremus</h1>
         </div>
