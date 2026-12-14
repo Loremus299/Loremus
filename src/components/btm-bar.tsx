@@ -13,7 +13,7 @@ export default function BottomBar() {
   }, [])
 
   return (
-    <div className="fixed bottom-0 flex h-10 w-screen border-t-2 border-accent-foreground bg-purple-500">
+    <div className="fixed bottom-0 flex h-10 w-screen border-t-2 border-accent-foreground bg-purple-500 portrait:hidden">
       <div className="mr-3 ml-3 grid h-10 place-items-center">
         <p>
           Lorem<span className="text-purple-900">OS</span>
