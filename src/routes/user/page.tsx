@@ -4,16 +4,27 @@ import gayIcon from "@/assets/socials/gay.png"
 import itchIcon from "@/assets/socials/itch.png"
 import bskyIcon from "@/assets/socials/bsky.png"
 import aiIcon from "@/assets/ai.png"
+import write from "@/assets/pen.wav"
 import {
   Tooltip,
   TooltipContent,
   TooltipTrigger,
 } from "@/components/ui/tooltip"
+import { useRef } from "react"
+import { InfoIcon } from "lucide-react"
 
 export default function Page() {
+  const audioRef = useRef<HTMLAudioElement>(null)
+
   return (
     <div className="user-bg grid min-h-screen w-screen place-items-center">
-      <main className="grid max-w-xl gap-3 border-2 border-blue-900 bg-yellow-50 p-4 text-blue-700 xl:w-xl portrait:m-4 landscape:m-8">
+      <audio className="hidden" ref={audioRef} src={write} loop={true} />
+      <main
+        className="grid max-w-xl gap-3 border-2 border-blue-900 bg-yellow-50 p-4 text-blue-700 xl:w-xl portrait:m-4 landscape:m-8"
+        onClick={() => audioRef.current!.play()}
+        onMouseEnter={() => audioRef.current!.play()}
+        onMouseLeave={() => audioRef.current!.pause()}
+      >
         <h1 className="text-2xl font-bold tracking-tighter">Loremus</h1>
         <p>
           My little place on the internet ;3 I like to make art, video games,
@@ -99,6 +110,14 @@ export default function Page() {
           <p>Loremus</p>
         </div>
       </main>
+      <Tooltip>
+        <TooltipTrigger>
+          <div className="mb-8 border-2 border-blue-900 bg-yellow-50 p-2 text-blue-700">
+            <InfoIcon />
+          </div>
+        </TooltipTrigger>
+        <TooltipContent>Click on letter for sound effects.</TooltipContent>
+      </Tooltip>
     </div>
   )
 }
