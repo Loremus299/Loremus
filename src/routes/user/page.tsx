@@ -94,8 +94,8 @@ export default function Page() {
               https://freesound.org/s/517176/ -- License: Creative Commons 0
             </p>
             <p>
-              writing - pen - wide 01.wav by Anthousai --
-              https://freesound.org/s/337087/ -- License: Creative Commons 0
+              Writing with a felt tip pen by MoKoLoKo --
+              https://freesound.org/s/325133/ -- License: Attribution 4.0
             </p>
           </div>
         </div>
